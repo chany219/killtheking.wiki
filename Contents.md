@@ -18,6 +18,7 @@
 
  * ### When the game ends, the server shows the result and replay
 
+
 ***
 ## Modification from first meeting
 * ### One of the CITIZENS becomes a spy, so spy takes charge of helping the KING.
