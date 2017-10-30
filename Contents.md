@@ -21,8 +21,7 @@
 
 ***
 ## Modification from first meeting
-```
-  One of the CITIZENS becomes a spy, so spy takes charge of helping the KING.
-  SPY wins if KING wins, spy loses if CITIZENS win.
-  Every client can know who is spy at the end of the game.
-```
+
+  * **One of the CITIZENS becomes a spy, so spy takes charge of helping the KING.**
+  * **SPY wins if KING wins, spy loses if CITIZENS win.**
+  * **Every client can know who is spy at the end of the game.**
