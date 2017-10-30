@@ -18,6 +18,6 @@ The scared king run away to forest, citizen began to find the king, setting fire
 
 ## Description
 
-* One of clients becomes a King and other become CITIZEN.
+* One of clients becomes a King and other becomes CITIZEN.
 * KING has to run away from CITIZEN.
 * CITIZEN have to chase the KING.
