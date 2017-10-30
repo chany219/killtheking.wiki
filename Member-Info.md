@@ -8,6 +8,10 @@
 
 **E-mail Address:** rkddn88@naver.com  
 
+***
+
+
+
 
 
 
@@ -22,6 +26,10 @@
 
 **E-mail Address:** bumjun7928@naver.com  
 
+***
+
+
+
 
 
 
@@ -30,8 +38,11 @@
 * ## 이원찬
 
 
-**Role:** Planning / Game interface design / Presentation /GUI programming
+**Role:** Game interface design / Presentation /GUI programming
 
 **Student No.**  201331803
 
-**E-mail Address:** chany219@naver.com  
+**E-mail Address:** chany219@naver.com 
+
+ 
+***
