@@ -2,5 +2,4 @@
 This is a Wiki page of our project "Kill the King"
 
 
-
-![](https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true)
+<img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true)" height=300></img>
