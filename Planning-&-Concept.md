@@ -1,0 +1,1 @@
+![](https://github.com/chany219/killtheking/blob/master/KakaoTalk_Photo_2017-10-30-18-45-04_12.jpeg?raw=true)
