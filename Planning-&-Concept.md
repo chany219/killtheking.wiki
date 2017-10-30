@@ -1,7 +1,7 @@
 
 ## Character and Map Design Concept
 
-<img src="https://github.com/chany219/killtheking/blob/master/KakaoTalk_Photo_2017-10-30-18-45-04_12.jpeg" height=800></img>
+<img src="https://github.com/chany219/killtheking/blob/master/KakaoTalk_Photo_2017-10-30-18-45-04_12.jpeg" height=600></img>
 
 
 **We draw character designs which can show a personality of different characters.**
