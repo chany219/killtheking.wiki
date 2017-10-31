@@ -10,7 +10,7 @@ Home
 
 2. [Planning & Concept](https://github.com/chany219/killtheking/wiki/2.-Planning-&-Concept)
 
-3. [Contents](https://github.com/chany219/killtheking/wiki/3.-Contents)
+3. [Contents & Modification](https://github.com/chany219/killtheking/wiki/3.-Contents)
 
 4. [Key features & Technology](https://github.com/chany219/killtheking/wiki/4.-Key-features-&-Technology)
 
