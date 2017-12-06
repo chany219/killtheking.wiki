@@ -38,10 +38,40 @@ Now We can draw our character image in there.
 
 
 ## Nov. 20
+(버튼 클릭 이미지)
+We can select button in game map to select first positions of characters.
 
 
 
-## Nov. 24
+## Nov. 22
+By Clicking buttons, We can move player's character freely.
+We have to send this data to server, And server will process those data to check it is ok or not.
+
+
+## Nov. 23~27
+Some of game algorithms are modified.
+Now Server can handle Client's position and send back to all Clients.
+
+## Nov. 30
+Now Citizen can burn trees when they move their position.
+And King can not move to ashes.
+
+All of the clients can not move their position from the edge of the map to the outside of the map
+Client can handle those invalid movement and send a message that is an invalid movement.
+
+## Dec. 1
+(로그인 창 이미지)
+We made Log-in Screen for our game to type IP address and Player's name.
+It will clearly shows our game's Story and Concept well.
+We combined two windows for information in one screen.
+
+And there are several modifying in Game Algorithm.
+
+
+
+## Dec. 5
+
+Now We modified King, Citizen, Spy images for update with Victory/Lose condition
 
 
 
