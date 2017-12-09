@@ -96,7 +96,7 @@ And there are several modifying in Game Algorithm.
 
 <img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/33796217-9984de9a-dd33-11e7-8f22-d2d9de4234ff.png" height=200></img>
 
-<img src="https://user-images.githubusercontent.com/26893019/33796226-a9b7c796-dd33-11e7-8baf-ec87a8432859.png" height=200></img>
+<img src="https://user-images.githubusercontent.com/26893019/33796226-a9b7c796-dd33-11e7-8baf-ec87a8432859.png" height=170></img>
 <img src="https://user-images.githubusercontent.com/26893019/33796219-99adf5f0-dd33-11e7-965c-2a64bc6607c5.png" height=200></img>
 
 Now We modified King, Citizen, Spy images for update with Victory/Lose condition
