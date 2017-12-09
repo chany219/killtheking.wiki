@@ -92,10 +92,11 @@ And there are several modifying in Game Algorithm.
 
 
 ## Dec. 5
-<img src="https://github.com/chany219/killtheking/blob/master/king.png?raw=true" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/33729976-ee6e3032-dbc1-11e7-9368-7be4f57e6d46.png" height=200></img>
+<img src="https://github.com/chany219/killtheking/blob/master/king.png?raw=true" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/33796216-995ba336-dd33-11e7-9ea4-1302862b4bb8.png" height=200></img>
 
-<img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/33729977-eeb53194-dbc1-11e7-833f-2d08c4411150.png" height=200></img>
+<img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/33796217-9984de9a-dd33-11e7-8f22-d2d9de4234ff.png" height=200></img>
 
-<img src="https://user-images.githubusercontent.com/26893019/33729978-eee5b3f0-dbc1-11e7-88bd-cbd118ee3cf4.jpeg" height=200></img>
+<img src="https://user-images.githubusercontent.com/26893019/33796226-a9b7c796-dd33-11e7-8baf-ec87a8432859.png" height=200></img>
+<img src="https://user-images.githubusercontent.com/26893019/33796219-99adf5f0-dd33-11e7-965c-2a64bc6607c5.png" height=200></img>
 
 Now We modified King, Citizen, Spy images for update with Victory/Lose condition
