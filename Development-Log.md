@@ -17,6 +17,7 @@ By test, We really enjoyed this. It was fun enough. And we could modified our ga
 ## Nov 11
 By referencing those blog. We accept how to draw a picture or figure in Java GUI
 http://blog.naver.com/1stwook/220138459087
+
 http://aiden1004.tistory.com/entry/자바-그래픽-네모상자사각형-그리기-drawRect-fillRect-clearRect
 http://alecture.blogspot.kr/2012/06/jinternalframe.html
 
