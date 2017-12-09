@@ -72,7 +72,8 @@ All of the clients can not move their position from the edge of the map to the o
 Client can handle those invalid movement and send a message that is an invalid movement.
 
 ## Dec. 1
-<img src="https://user-images.githubusercontent.com/26893019/33730416-4025a062-dbc3-11e7-903a-2adececec9b0.png" height=200></img>
+<img src="https://user-images.githubusercontent.com/26893019/33730416-4025a062-dbc3-11e7-903a-2adececec9b0.png" height=350></img>
+
 We made Log-in Screen for our game to type IP address and Player's name.
 It will clearly shows our game's Story and Concept well.
 We combined two windows for information in one screen.
