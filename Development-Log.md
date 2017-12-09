@@ -24,7 +24,7 @@ http://aiden1004.tistory.com/entry/자바-그래픽-네모상자사각형-그리
 
 
 
-체스판 그려놓은 사진
+<img src="https://user-images.githubusercontent.com/26893019/33730258-bd22b484-dbc2-11e7-82f3-436ad07dd675.png" height=400></img> 
 We finally drew a chess map in our GUI screen.
 
 
@@ -76,7 +76,6 @@ And there are several modifying in Game Algorithm.
 ## Dec. 5
 
 Now We modified King, Citizen, Spy images for update with Victory/Lose condition
-
 
 
 
