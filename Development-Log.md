@@ -2,14 +2,17 @@
 
 ## Oct.1 ~ Oct.10
 
-(노트에 그려진 게임 컨셉 이미지 그림)
+<img src="https://github.com/chany219/killtheking/blob/master/paper.jpeg?raw=true" height=300></img>
 
 We decided our project, Kill the king.
 Basic concept of this game are completed before proposal.
 
 ## Oct.11
 
-(종이로 해보는 사진)
+<img src="https://user-images.githubusercontent.com/26893019/33796160-6b0112c4-dd32-11e7-88b8-65794188b40e.png" height=300></img>
+
+<img src="https://user-images.githubusercontent.com/26893019/33796161-6b2fd064-dd32-11e7-955e-028832bc60c6.png" height=300></img>
+
 To improve Our project has a fun, We test our game with paper and pen.
 By test, We really enjoyed this. It was fun enough. And we could modified our game's rule easily.
 
@@ -96,4 +99,3 @@ And there are several modifying in Game Algorithm.
 <img src="https://user-images.githubusercontent.com/26893019/33729978-eee5b3f0-dbc1-11e7-88bd-cbd118ee3cf4.jpeg" height=200></img>
 
 Now We modified King, Citizen, Spy images for update with Victory/Lose condition
-
