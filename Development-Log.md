@@ -13,6 +13,10 @@ Basic concept of this game are completed before proposal.
 To improve Our project has a fun, We test our game with paper and pen.
 By test, We really enjoyed this. It was fun enough. And we could modified our game's rule easily.
 
+## Oct.25
+<img src="https://user-images.githubusercontent.com/26893019/33730257-bcba665e-dbc2-11e7-8e57-9dc73735d455.png" height=300></img> 
+We modified Our chatting program assignment.
+
 
 ## Nov 11
 By referencing those blog. We accept how to draw a picture or figure in Java GUI
@@ -24,19 +28,19 @@ http://aiden1004.tistory.com/entry/자바-그래픽-네모상자사각형-그리
 
 
 
-<img src="https://user-images.githubusercontent.com/26893019/33730258-bd22b484-dbc2-11e7-82f3-436ad07dd675.png" height=400></img> 
+<img src="https://user-images.githubusercontent.com/26893019/33730258-bd22b484-dbc2-11e7-82f3-436ad07dd675.png" height=300></img> 
 We finally drew a chess map in our GUI screen.
 
 
 
 ## Nov 13
-(체스판에 왕이나 백성 올라간 사진)
+<img src="https://user-images.githubusercontent.com/26893019/33730259-bd578d80-dbc2-11e7-8dfe-4a4eeb97d519.png" height=300></img> 
 Now We can draw our character image in there.
 
 
 
 ## Nov. 16
-(신나서 채팅방에 신난다고 적어놓은 채팅+게임+버튼 합쳐진 화면)
+(https://user-images.githubusercontent.com/26893019/33730259-bd578d80-dbc2-11e7-8dfe-4a4eeb97d519.png
 오랜 기간의 노력 끝에 채팅창과 버튼,게임 화면을 한 화면에 합쳐놓는 것을 성공했다
 
 
@@ -76,7 +80,6 @@ And there are several modifying in Game Algorithm.
 ## Dec. 5
 
 Now We modified King, Citizen, Spy images for update with Victory/Lose condition
-
 
 
 
