@@ -60,9 +60,15 @@ By Clicking buttons, We can move player's character freely.
 We have to send this data to server, And server will process those data to check it is ok or not.
 
 
-## Nov. 23~27
+## Nov. 23
 Some of game algorithms are modified.
 Now Server can handle Client's position and send back to all Clients.
+
+## Nov. 27
+<img src="https://user-images.githubusercontent.com/26893019/33730415-3ff2f45a-dbc3-11e7-9fb9-ab0206a644b7.jpeg" height=350></img>
+
+We made a rough sketch of our project's main screen which is used for Log-in screen
+
 
 ## Nov. 30
 Now Citizen can burn trees when they move their position.
@@ -90,5 +96,4 @@ And there are several modifying in Game Algorithm.
 <img src="https://user-images.githubusercontent.com/26893019/33729978-eee5b3f0-dbc1-11e7-88bd-cbd118ee3cf4.jpeg" height=200></img>
 
 Now We modified King, Citizen, Spy images for update with Victory/Lose condition
-
 
