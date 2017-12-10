@@ -6,6 +6,8 @@
 
 We decided our project, Kill the king.
 Basic concept of this game are completed before proposal.
+It was really rough idea but it contains our core game algorithm well.
+This idea was useful to implement our project.
 
 ## Oct.11
 
