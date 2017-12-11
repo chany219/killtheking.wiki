@@ -2,11 +2,13 @@
 This is a Wiki page of our project, "Kill the King"
 
 
-<img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true)" height=300></img>
+<img src="https://user-images.githubusercontent.com/26893019/33815860-3db04c58-de78-11e7-8bd4-992aaaa8d19e.png" height=300></img>
   
 
-
 ### Page of our Wiki
+
+<img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true)" height=100></img>
+
 Home
 1. [Main Goal & Description](https://github.com/chany219/killtheking/wiki/1.-Main-Goal-&-Description)
 
@@ -19,6 +21,5 @@ Home
 5. [Timeline](https://github.com/chany219/killtheking/wiki/5.-TimeLine)  
 
 6. [Member info](https://github.com/chany219/killtheking/wiki/Member-Info)
-
 
 
