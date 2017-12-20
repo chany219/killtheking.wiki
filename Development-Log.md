@@ -124,3 +124,7 @@ Citizen's View
 <img src="https://user-images.githubusercontent.com/26893019/34204409-dc6cf9b8-e5c1-11e7-944a-27621d9605f8.png" height=350></img>
 
 King's View
+
+
+
+We finally finished our project. This is a actual game screen that we made
