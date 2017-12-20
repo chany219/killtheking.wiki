@@ -133,5 +133,18 @@ Citizen's View
 King's View
 
 
-
 We finally finished our project. This is a actual game screen that we made
+
+
+
+<img src="hhttps://user-images.githubusercontent.com/26893019/34205920-a9becbda-e5c7-11e7-8b05-672796c7c7a4.png" height=350></img>
+
+Citizen Victory screen
+
+<img src="https://user-images.githubusercontent.com/26893019/34206373-a3e37d58-e5c9-11e7-9a96-ddbaf83ee960.png" height=350></img>
+
+We can move forward & back each turn by BACK/GO Button which show up after end of game
+
+<img src="https://user-images.githubusercontent.com/26893019/34205918-a9972652-e5c7-11e7-8b5c-d4366140028c.png" height=350></img>
+
+MOVE FOWARD RESULT
