@@ -52,6 +52,7 @@ With several trial and error. We finally drew a chess map in our GUI screen.
 <img src="https://user-images.githubusercontent.com/26893019/33730259-bd578d80-dbc2-11e7-8dfe-4a4eeb97d519.png" height=300></img>
 
 We finally combine chatting screen, direction buttons and game map in one screen
+And we also changed map icon image to indivisual buttons
 
 
 ## Nov. 17
