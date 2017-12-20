@@ -137,7 +137,7 @@ We finally finished our project. This is a actual game screen that we made
 
 
 
-<img src="hhttps://user-images.githubusercontent.com/26893019/34205920-a9becbda-e5c7-11e7-8b05-672796c7c7a4.png" height=350></img>
+<img src="https://user-images.githubusercontent.com/26893019/34205920-a9becbda-e5c7-11e7-8b05-672796c7c7a4.png" height=350></img>
 
 Citizen Victory screen
 
