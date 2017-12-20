@@ -53,6 +53,26 @@ Now We can draw our character image in there.
 We finally combine chatting screen, direction buttons and game map in one screen
 
 
+## Nov. 17
+<img src="https://github.com/chany219/killtheking/blob/master/king.png?raw=true" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/33796216-995ba336-dd33-11e7-9ea4-1302862b4bb8.png" height=200></img>
+
+<img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/33796217-9984de9a-dd33-11e7-8f22-d2d9de4234ff.png" height=200></img>
+
+<img src="https://user-images.githubusercontent.com/26893019/33796226-a9b7c796-dd33-11e7-8baf-ec87a8432859.png" height=170></img>
+<img src="https://user-images.githubusercontent.com/26893019/33796219-99adf5f0-dd33-11e7-965c-2a64bc6607c5.png" height=200></img>
+
+Now We modified King, Citizen, Spy images for update with Victory/Lose condition
+
+
+## Nov. 18
+<img src="https://user-images.githubusercontent.com/26893019/34204483-1ad8957c-e5c2-11e7-8752-e40d650959ee.png" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/34204492-2357535a-e5c2-11e7-91b8-71ff5a1b0e78.png" height=200></img>
+
+<img src="https://user-images.githubusercontent.com/26893019/34204502-2cdaa602-e5c2-11e7-926c-a2b253563cfd.png" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/34204510-35285502-e5c2-11e7-805c-aa3fbcc731e1.png" height=200></img>
+
+
+Now We modified Tree, Ash images for game concept
+
+
 
 ## Nov. 20
 <img src="https://user-images.githubusercontent.com/26893019/34205605-60e8982e-e5c6-11e7-87fc-9721fea6020f.png" height=300></img>
@@ -97,28 +117,6 @@ It will clearly shows our game's Story and Concept well.
 We combined two windows for information in one screen.
 
 And there are several modifying in Game Algorithm.
-
-
-
-## Dec. 5
-<img src="https://github.com/chany219/killtheking/blob/master/king.png?raw=true" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/33796216-995ba336-dd33-11e7-9ea4-1302862b4bb8.png" height=200></img>
-
-<img src="https://github.com/chany219/killtheking/blob/master/citizen.png?raw=true" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/33796217-9984de9a-dd33-11e7-8f22-d2d9de4234ff.png" height=200></img>
-
-<img src="https://user-images.githubusercontent.com/26893019/33796226-a9b7c796-dd33-11e7-8baf-ec87a8432859.png" height=170></img>
-<img src="https://user-images.githubusercontent.com/26893019/33796219-99adf5f0-dd33-11e7-965c-2a64bc6607c5.png" height=200></img>
-
-Now We modified King, Citizen, Spy images for update with Victory/Lose condition
-
-
-
-## Dec. 7
-<img src="https://user-images.githubusercontent.com/26893019/34204483-1ad8957c-e5c2-11e7-8752-e40d650959ee.png" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/34204492-2357535a-e5c2-11e7-91b8-71ff5a1b0e78.png" height=200></img>
-
-<img src="https://user-images.githubusercontent.com/26893019/34204502-2cdaa602-e5c2-11e7-926c-a2b253563cfd.png" height=200></img> <img src="https://user-images.githubusercontent.com/26893019/34204510-35285502-e5c2-11e7-805c-aa3fbcc731e1.png" height=200></img>
-
-
-Now We modified Tree, Ash images for game concept
 
 
 
