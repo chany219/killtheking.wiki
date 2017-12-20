@@ -47,7 +47,7 @@ Now We can draw our character image in there.
 With several trial and error. We finally drew a chess map in our GUI screen.
 
 **Assign random roles that do not overlap with incoming clients.**
-**4 clients are entered, game start.**
+### **4 clients are entered, game start.**
 
 
 
