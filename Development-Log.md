@@ -112,3 +112,15 @@ Now We modified King, Citizen, Spy images for update with Victory/Lose condition
 
 
 Now We modified Tree, Ash images for game concept
+
+
+
+## Dec. 8
+
+<img src="https://user-images.githubusercontent.com/26893019/34204408-dc4197b4-e5c1-11e7-8a6f-ebf4b91a17f0.png" height=200></img>
+
+Citizen's View
+
+<img src="https://user-images.githubusercontent.com/26893019/34204409-dc6cf9b8-e5c1-11e7-944a-27621d9605f8.png" height=200></img>
+
+King's View
