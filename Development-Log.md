@@ -55,9 +55,9 @@ We finally combine chatting screen, direction buttons and game map in one screen
 
 
 ## Nov. 20
-<img src="https://user-images.githubusercontent.com/26893019/34205605-60e8982e-e5c6-11e7-87fc-9721fea6020f.png" height=200></img>
+<img src="https://user-images.githubusercontent.com/26893019/34205605-60e8982e-e5c6-11e7-87fc-9721fea6020f.png" height=300></img>
 
-<img src="https://user-images.githubusercontent.com/26893019/34205606-61128c2e-e5c6-11e7-9fb7-3992d8c9a145.png" height=200></img>
+<img src="https://user-images.githubusercontent.com/26893019/34205606-61128c2e-e5c6-11e7-9fb7-3992d8c9a145.png" height=300></img>
 
 
 We can select button in game map to select first positions of characters.
@@ -66,7 +66,7 @@ We can select button in game map to select first positions of characters.
 
 ## Nov. 22
 
-<img src="https://user-images.githubusercontent.com/26893019/34205715-d5522b80-e5c6-11e7-9251-f71d11cb751c.png" height=200></img>
+<img src="https://user-images.githubusercontent.com/26893019/34205715-d5522b80-e5c6-11e7-9251-f71d11cb751c.png" height=300></img>
 
 By Clicking buttons, We can move player's character's position.
 We have to send this data to server, And server will process those data to check it is ok or not.
