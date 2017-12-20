@@ -129,7 +129,7 @@ We combined two windows for information in one screen.
 
 And there are several modifying in Game Algorithm.
 
-**We added method to show replay to all clients individually after game ends.**
+###We added method to show replay to all clients individually after game ends.
 
 
 ## Dec. 8
