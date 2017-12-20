@@ -26,22 +26,23 @@ We modified Our chatting program assignment.
 
 ## Nov 11
 By referencing those blog. We accept how to draw a picture or figure in Java GUI
+
 http://blog.naver.com/1stwook/220138459087
 
 http://alecture.blogspot.kr/2012/06/jinternalframe.html
 
 http://aiden1004.tistory.com/entry/자바-그래픽-네모상자사각형-그리기-drawRect-fillRect-clearRect
 
-
+<img src="https://user-images.githubusercontent.com/26893019/34205916-a946ce32-e5c7-11e7-83ea-09e8d5fbe9ae.png" height=300></img> 
 
 <img src="https://user-images.githubusercontent.com/26893019/33730258-bd22b484-dbc2-11e7-82f3-436ad07dd675.png" height=300></img> 
 
-We finally drew a chess map in our GUI screen.
+With several trial and error. We finally drew a chess map in our GUI screen.
 
 
 
 ## Nov 13
-<img src="https://user-images.githubusercontent.com/26893019/33730259-bd578d80-dbc2-11e7-8dfe-4a4eeb97d519.png" height=300></img> 
+<img src="https://user-images.githubusercontent.com/26893019/34205915-a90bce7c-e5c7-11e7-9370-19bf25350717.png" height=300></img> 
 
 Now We can draw our character image in there.
 
