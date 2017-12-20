@@ -46,8 +46,8 @@ Now We can draw our character image in there.
 
 With several trial and error. We finally drew a chess map in our GUI screen.
 
-**Assign random roles that do not overlap with incoming clients.**
-### **4 clients are entered, game start.**
+###Assign random roles that do not overlap with incoming clients.
+### 4 clients are entered, game start.
 
 
 
@@ -79,7 +79,7 @@ Now We modified Tree, Ash images for game concept
 
 ## Nov. 19
 
-**After the client picks up the first place chosen, it instructs the client to select again when the overlap occurs. Otherwise, start the first turn.**
+###After the client picks up the first place chosen, it instructs the client to select again when the overlap occurs. Otherwise, start the first turn.
 
 
 ## Nov. 20
@@ -99,7 +99,7 @@ We can select button in game map to select first positions of characters.
 By Clicking buttons, We can move player's character's position.
 We have to send this data to server, And server will process those data to check it is ok or not.
 
-**Combine the position of each player's movements to deliver the game's win / loss and the progress of the next turn to the server.**
+###Combine the position of each player's movements to deliver the game's win / loss and the progress of the next turn to the server.
 
 
 ## Nov. 23
@@ -111,7 +111,7 @@ Now Server can handle Client's position and send back to all Clients.
 
 We made a rough sketch of our project's main screen which is used for Log-in screen
 
-**We added method to clients who is dead can observe king's screen. (observer mode)**
+###We added method to clients who is dead can observe king's screen. (observer mode)
 
 ## Nov. 30
 Now Citizen can burn trees when they move their position.
