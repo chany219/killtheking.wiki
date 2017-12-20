@@ -22,4 +22,6 @@ Home
 
 6. [Member info](https://github.com/chany219/killtheking/wiki/Member-Info)
 
+[DEVELOPMENT LOG](https://github.com/chany219/killtheking/wiki/Development-Log)
+
 
